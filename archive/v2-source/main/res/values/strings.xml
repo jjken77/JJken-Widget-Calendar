@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JJken</string>
+    <string name="widget_description">半透明月历桌面小组件：每天直接显示日程，最多三条，更多用 +N 收起。</string>
+</resources>
+

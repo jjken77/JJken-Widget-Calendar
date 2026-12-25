@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JJken 桌面日历</string>
+    <string name="widget_name">JJken 月历</string>
+    <string name="widget_description">只读显示小米系统日历：半透明月视图，每天最多三条日程，更多显示 +N。点日期打开系统日历。</string>
+</resources>
+

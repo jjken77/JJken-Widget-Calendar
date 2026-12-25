@@ -1,0 +1,26 @@
+*.iml
+.gradle/
+.idea/
+.kotlin/
+build/
+captures/
+local.properties
+.externalNativeBuild/
+.cxx/
+app/build/
+
+# Never commit signing material or local secrets.
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.pk8
+keystore.properties
+signing.properties
+secrets.properties
+.env
+
+# Local-only staged binaries (upload these as GitHub Release assets instead).
+release-assets/

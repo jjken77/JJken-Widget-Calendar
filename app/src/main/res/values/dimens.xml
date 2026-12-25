@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dense month grid used by the home-screen widget. -->
+    <!-- The Redmi launcher gives a 4x5 widget 344 x 485 dp. Six fixed rows
+         (70 dp each) keep every month, including six-week months, fully
+         visible inside that space. -->
+    <dimen name="widget_cell_height">70dp</dimen>
+    <dimen name="widget_chip_height">10dp</dimen>
+</resources>
